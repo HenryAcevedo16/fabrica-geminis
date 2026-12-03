@@ -1,0 +1,2 @@
+COPIA del motor de la fábrica de shorts. No se edita aquí: se regenera con
+  node <motor>/herramientas/corto.mjs sincronizar <este proyecto>

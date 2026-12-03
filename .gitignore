@@ -1,0 +1,52 @@
+# Nocturno (la fábrica de shorts y su panel): lo que NO va al repositorio que se instala con un comando.
+
+# lo de cada usuario: sus vídeos, sus claves, su cupo y los datos del panel
+videos/
+claves.env
+claves.env.tmp
+cupo.jsonl
+panel/datos/
+
+# material de estudio del canal de referencia: privado, no se reparte
+formato/referencias/
+
+# la biblioteca de sonido: la de origen (biblioteca/, con lo que la baja) y la de la fábrica (sonidos/, que hace
+# herramientas/biblioteca.py y el instalador baja aparte, en datos/): pesan gigas y no van en el paquete del código
+biblioteca/
+sonidos/
+
+# pruebas y restos de trabajo
+pruebas/
+!panel/pruebas/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+node_modules/
+
+# las notas internas de trabajo (se quedan en el PC donde se desarrolla)
+BITACORA.md
+ROADMAP.md
+panel/DESPLIEGUE.md
+panel/README.md
+motor/ENCARGO.md
+voces-cartesia.json
+.codex/config.local.toml
+.codex/auth.json
+
+# lo que sale de probar la demo del motor (se rehace con sus órdenes)
+motor/demo/renders/
+motor/demo/fotos/
+motor/demo/fotos-sin-gpu/
+
+# archivos de estado local de ejecución / CLI
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.sandbox_migration
+installation_id
+sessions/
+skills/
+.tmp/
+tmp/
+thread-writer-locks/
